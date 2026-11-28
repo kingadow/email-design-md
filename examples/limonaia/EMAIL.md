@@ -11,7 +11,7 @@ Limonaia is a fictional brand. Use this file as a model for your own.
 ## Brand
 
 - **What it sells:** herbal tea from the Cilento coast in southern Italy, made from lemons, figs,
-  wild fennel, sage, bergamot and chamomile. Loose-leaf, in refillable matte ceramic jars, plus
+  wild fennel, sage, rosemary and chamomile. Loose-leaf, in refillable matte ceramic jars, plus
   a discovery set, gift boxes and a subscription.
 - **Who it's for:** people who have been to Italy and want the feeling back at home, and people
   buying a gift that feels personal.
@@ -32,7 +32,7 @@ coast and dated on every jar.
 |---|---|
 | A blend for every hour | Alba at dawn, Mattina with breakfast, and on to Sera after dinner. |
 | Dated on every jar | The harvest month is on every label, so you know how fresh it is. |
-| One coast | Lemons, figs, wild fennel, sage, bergamot and chamomile, all from Cilento. |
+| One coast | Lemons, figs, wild fennel, sage, rosemary and chamomile, all from Cilento. |
 | Keep the jar | Refills are $19 in a paper pouch, or 15% less on subscription. |
 | Real seasons | Estate in summer, Natale in winter. Then they're gone until next year. |
 | Gifts that feel chosen | Three blends in a wooden box, your note on the card, packed by hand. |
@@ -45,7 +45,7 @@ coast and dated on every jar.
 
 | Product | What's in it | Jar color | Size | Price | Notes |
 |---|---|---|---|---|---|
-| Alba (dawn) | Bergamot, lemon verbena | Lemon yellow | 80 g jar | $24 | |
+| Alba (dawn) | Lemon, myrtle | Lemon yellow | 80 g jar | $24 | |
 | Mattina (morning) | Lemon, wild fennel | Cream | 80 g jar | $24 | Best seller. The welcome gift. |
 | Mezzogiorno (midday) | Sage, rosemary, mint | Pale olive | 80 g jar | $24 | |
 | Pomeriggio (afternoon) | Fig leaf, honeybush, orange peel | Terracotta | 80 g jar | $24 | Gifting favorite |
@@ -239,8 +239,8 @@ summer scenes show the tea iced.
 | Lemons and mint | A basket of lemons and fresh mint, dried hibiscus beside it | Nothing | Estate stories |
 | Lemon basket | Lemons with sage, rosemary and fennel flower | Nothing | The harvest in general. No mint |
 
-The harvest months on the labels: Alba January, Mattina June, Mezzogiorno May, Pomeriggio August,
-Sera April, Estate July, Natale November, all 2026. Replace the photos after each harvest.
+The harvest months on the labels: Alba January, Mezzogiorno and Pomeriggio May, Mattina and Sera June,
+Estate July, Natale November, all 2026. Replace the photos after each harvest.
 
 ## Voice
 
