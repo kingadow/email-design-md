@@ -86,6 +86,8 @@ A frame that looks right but is built wrong becomes a broken email.
 **Text**
 - Live, editable text, never outlined.
 - Every text box grows with its text. Fixed-size text boxes clip when the fallback font is wider.
+  In the Plugin API, set the width with `resize()` first, then `textAutoResize = 'HEIGHT'`.
+  `resize()` fixes the size, so calling it after undoes the auto-height and the text clips.
 - Text styles for every layer, with line height and letter spacing set. Logo wordmarks are
   artwork and are exempt.
 - No rotated text.
@@ -93,6 +95,8 @@ A frame that looks right but is built wrong becomes a broken email.
 **Color**
 - Every fill bound to a color variable, except logo artwork. No opacity tricks: use a real
   lighter color.
+- A new frame from `figma.createFrame()` starts with a white fill. Clear it (`fills = []`) on
+  frames that only hold layout, or white boxes show up on colored sections.
 - Buttons are a filled shape behind the label.
 
 **Spacing**

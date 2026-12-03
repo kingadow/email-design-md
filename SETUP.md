@@ -6,6 +6,12 @@ You don't need all of it on day one. Work top to bottom: the early items do the 
 
 ---
 
+## 0. Access
+
+**An edit seat.** The AI works in your file through the Figma connector, and a View seat can't change anything through it. Use a Full seat on the team that owns the file.
+
+**Room for your pages.** A file on Figma's free Starter plan holds 3 pages at most. Fit the brand kit, components and emails into that, or keep the file on a paid plan.
+
 ## 1. Brand truth
 
 **A brand kit page.** One page in the file covering the logo, color, type, photography and voice. It's where people check the rules, and `EMAIL.md` is its text twin for the AI.
